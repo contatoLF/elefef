@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Documento de Design - Agência Elefef</title>
+<style>
+  :root{--azul:#1E73BE;--ciano:#15E6F5;--texto:#58595F;--accent:#197278;--creme:#FEF2E4;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#333;line-height:1.6;background:#f5f7fa;padding:40px 20px;}
+  .wrap{max-width:900px;margin:0 auto;background:#fff;padding:50px;border-radius:12px;box-shadow:0 4px 24px rgba(0,0,0,.08);}
+  h1{color:var(--azul);font-size:34px;margin-bottom:6px;}
+  h2{color:var(--azul);font-size:24px;margin:36px 0 14px;border-bottom:2px solid var(--ciano);padding-bottom:6px;}
+  h3{color:#333;font-size:18px;margin:22px 0 8px;}
+  p,li{font-size:15px;color:#444;margin-bottom:8px;}
+  ul{margin-left:22px;}
+  .sub{color:#888;font-size:14px;margin-bottom:20px;}
+  .swatches{display:flex;flex-wrap:wrap;gap:12px;margin:14px 0;}
+  .sw{width:150px;border:1px solid #eee;border-radius:8px;overflow:hidden;font-size:13px;}
+  .sw .box{height:60px;}
+  .sw .lbl{padding:8px;}
+  .sw code{font-size:12px;color:#666;}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px;}
+  th,td{border:1px solid #e3e8ee;padding:8px 10px;text-align:left;}
+  th{background:var(--azul);color:#fff;}
+  .tag{display:inline-block;background:var(--creme);color:#7a5a2e;padding:2px 10px;border-radius:20px;font-size:12px;margin:2px;}
+  .pill{display:inline-block;background:var(--azul);color:#fff;padding:8px 22px;border-radius:30px;font-size:13px;}
+  .pill.ciano{background:var(--ciano);color:#0a3a4a;}
+  .note{background:#f0f6ff;border-left:4px solid var(--azul);padding:12px 16px;margin:12px 0;font-size:14px;border-radius:0 6px 6px 0;}
+  .quote{font-style:italic;color:#666;border-left:3px solid var(--ciano);padding-left:14px;margin:8px 0;}
+  footer{margin-top:40px;padding-top:20px;border-top:1px solid #eee;color:#999;font-size:13px;text-align:center;}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Documento de Design — Agência Elefef</h1>
+<p class="sub">Guia de referência para recriação do site &middot; elefef.com.br &middot; Plataforma original: WordPress + Elementor</p>
+
+<h2>1. Paleta de Cores</h2>
+<div class="swatches">
+  <div class="sw"><div class="box" style="background:#1E73BE"></div><div class="lbl"><strong>Primária</strong><br><code>#1E73BE</code></div></div>
+  <div class="sw"><div class="box" style="background:#15E6F5"></div><div class="lbl"><strong>Secundária</strong><br><code>#15E6F5</code></div></div>
+  <div class="sw"><div class="box" style="background:#197278"></div><div class="lbl"><strong>Accent</strong><br><code>#197278</code></div></div>
+  <div class="sw"><div class="box" style="background:#58595F"></div><div class="lbl" style="color:#fff;background:#58595F"><strong>Texto</strong><br><code style="color:#ddd">#58595F</code></div></div>
+  <div class="sw"><div class="box" style="background:#FEF2E4"></div><div class="lbl"><strong>Fundo Accent</strong><br><code>#FEF2E4</code></div></div>
+  <div class="sw"><div class="box" style="background:#FFFFFF;border-bottom:1px solid #eee"></div><div class="lbl"><strong>Fundo</strong><br><code>#FFFFFF</code></div></div>
+  <div class="sw"><div class="box" style="background:#1a1a1a"></div><div class="lbl"><strong>Footer (escuro)</strong><br><code>~#1a1a1a</code></div></div>
+</div>
+<p>Azul primário usado em títulos, links, botões e seções hero. Ciano usado em CTAs de destaque. Títulos escuros usam <code>#333333</code>.</p>
+
+<h2>2. Tipografia</h2>
+<table>
+<tr><th>Uso</th><th>Fonte</th><th>Peso</th><th>Tamanho aprox.</th></tr>
+<tr><td>Títulos (H1/H2/H3)</td><td>Poppins</td><td>600 (alguns 500)</td><td>H1 40–45px / H2 32px</td></tr>
+<tr><td>Corpo / parágrafos</td><td>Figtree</td><td>400</td><td>16px (line-height 1.5em)</td></tr>
+<tr><td>Texto destaque / accent</td><td>Figtree</td><td>400</td><td>16px</td></tr>
+</table>
+<div class="note">As fontes oficiais são <strong>Poppins</strong> (títulos) e <strong>Figtree</strong> (texto), definidas como variáveis globais do Elementor. Ambas estão disponíveis no Google Fonts.</div>
+
+<h2>3. Componentes &amp; Layout</h2>
+<h3>Header (fixo, fundo branco)</h3>
+<ul>
+<li>Logo "élefef" (ícone de carrinho) à esquerda.</li>
+<li>Menu central: SOBRE &middot; GESTÃO DE TRÁFEGO ▾ &middot; SOLUÇÕES ▾ &middot; BLOG &middot; ORÇAMENTO.</li>
+<li>Botão "ORÇAMENTO" à direita — pill azul (#1E73BE), texto branco.</li>
+<li>Item ativo do menu sublinhado em ciano.</li>
+</ul>
+<h3>Botões</h3>
+<p><span class="pill">CTA primário (azul)</span> &nbsp; <span class="pill ciano">CTA destaque (ciano)</span></p>
+<p>Formato pill (border-radius alto), padding generoso. Variações: branco com texto escuro, cinza.</p>
+<h3>Seções Hero</h3>
+<p>Fundo azul sólido (#1E73BE) com texto branco e ilustração/foto à direita. Títulos grandes em Poppins.</p>
+<h3>Footer (escuro)</h3>
+<ul>
+<li>Bloco CTA: "Seu cliente ideal está a um clique de distância... <strong>Levamos ele até você!</strong>" + botões SOLICITE ORÇAMENTO / AGENDAR REUNIÃO.</li>
+<li>4 colunas de links: <strong>Nossa Agência</strong> (Sobre nós, Serviços, Equipe, Agende uma Reunião, Solicite um Orçamento) | <strong>Gestão de Tráfego</strong> (E-commerce, Negócio Local, Info Produto, Marketing Político, SaaS) | <strong>Plataforma</strong> (Google Ads, Meta Ads, Tiktok Ads, Bing Ads, Globo Ads) | <strong>Soluções E-commerce</strong> (Implatação, Migração de Plataforma, Suporte e Evolução, SEO, Marketplace).</li>
+<li>Rodapé: "Todos os Direitos Reservados - Desenvolvimento Interno".</li>
+</ul>
+
+<h2>4. Tom de Voz</h2>
+<p>Direto, comercial e provocativo, focado em resultado e vendas. Linguagem acessível para PMEs, e-commerces e negócios locais. Uso intenso de CTAs e prova social (números, certificações).</p>
+<p class="quote">"Pare de queimar dinheiro com anúncios que não convertem!"</p>
+<p class="quote">"A melhor forma de encontrar seu cliente é ser encontrado por ele..."</p>
+<p>CTAs recorrentes: <span class="tag">Solicite um orçamento</span><span class="tag">Agende agora</span><span class="tag">Vamos conversar</span><span class="tag">Agende uma reunião</span><span class="tag">Fale conosco</span></p>
+
+<h2>5. Contato</h2>
+<p>WhatsApp / Telegram: <strong>+55 11 94063-5670</strong></p>
+
+<h2>6. Autor / Persona</h2>
+<p><strong>Luiz Felipe Freitas</strong> — Coordenador de Tráfego e Consultor de e-commerce.</p>
+<p>Gerente de e-commerce, passagens por agências de performance. Já gerenciou projetos em Vtex, Nuvemshop, Loja Integrada, Tray Commerce, WooCommerce, Magento e Shopify. Certificações Google Ads e Meta Blueprint; parceiro Tray e NuvemShop; MBA em Gestão de Projetos (USP); graduação FATEC-Santos. Atua com marketing digital desde 2014.</p>
+
+<h2>7. Inventário de Páginas (institucionais)</h2>
+<h3>Páginas com conteúdo</h3>
+<table>
+<tr><th>Página</th><th>URL</th><th>Status</th></tr>
+<tr><td>Home</td><td>/</td><td>Completa</td></tr>
+<tr><td>Quem Somos</td><td>/quem-somos/</td><td>Completa</td></tr>
+<tr><td>Soluções</td><td>/agencia/</td><td>Só título + footer</td></tr>
+<tr><td>Gestão de Tráfego</td><td>/agencia/gestao-de-trafego/</td><td>Completa</td></tr>
+<tr><td>Tráfego Local p/ Empresas</td><td>/agencia/gestao-de-trafego-local-para-empresas/</td><td>Completa (longa)</td></tr>
+<tr><td>Google Ads e-commerce</td><td>/agencia/google-ads-para-e-commerce/</td><td>Completa</td></tr>
+<tr><td>Meta Ads e-commerce</td><td>/agencia/meta-ads-para-e-commerce/</td><td>Completa</td></tr>
+<tr><td>Shopee Ads</td><td>/agencia/shopee-ads/</td><td>Completa</td></tr>
+<tr><td>Amazon Ads</td><td>/agencia/gestao-de-amazon-ads/</td><td>Completa</td></tr>
+<tr><td>Consultoria e-commerce</td><td>/agencia/consultoria-em-e-commerce/</td><td>Completa</td></tr>
+<tr><td>Implantação e-commerce</td><td>/agencia/implantacao-de-e-commerce/</td><td>Completa</td></tr>
+<tr><td>Suporte e Evolução</td><td>/agencia/suporte-e-evolucao-de-e-commerce/</td><td>Completa</td></tr>
+<tr><td>SEO e-commerce</td><td>/agencia/seo-para-e-commerce/</td><td>Completa</td></tr>
+<tr><td>Gestão (terceirização) e-commerce</td><td>/agencia/gestao-de-e-commerce/</td><td>Completa</td></tr>
+<tr><td>Orçamento</td><td>/orcamento/</td><td>Contato</td></tr>
+<tr><td>Blog + 7 posts</td><td>/blog/</td><td>Completa</td></tr>
+</table>
+<h3>Páginas vazias / em construção</h3>
+<p>Infoproduto, Mercado Ads, Migração de Plataforma, Automações e CRM, Gestão de Tráfego para E-commerce (apenas título, sem conteúdo).</p>
+<h3>Excluídas do escopo</h3>
+<p>/rdr/* e /marketing-politico/* (projetos de clientes), além de duplicatas/testes (/home/, /teste/, /sobre/, etc.).</p>
+
+<h2>8. Conteúdo-chave por página</h2>
+
+<h3>Home</h3>
+<p><strong>Hero:</strong> "A melhor forma de encontrar seu cliente é ser encontrado por ele..." + subtítulo sobre experiência em gestão de tráfego pago. Botão "Vamos conversar".</p>
+<p><strong>Nossa Missão:</strong> proporcionar soluções eficazes em gestão de tráfego pago para negócios locais e e-commerces.</p>
+<p><strong>CTA:</strong> "Pronto para impulsionar seu negócio?" + botão "Agende agora".</p>
+<p><strong>Gestão de Tráfego Pago:</strong> cards de Google Ads, Meta Ads, Shopee Ads, Tiktok Ads, Globo Ads, Amazon Ads.</p>
+
+<h3>Quem Somos</h3>
+<p>Perfil de Luiz Freitas — Coordenador de Tráfego e Consultor de e-commerce (ver seção 6).</p>
+
+<h3>Tráfego Local para Empresas</h3>
+<p>Página de conversão focada em buscas "perto de mim", demanda digital, campanhas 100% geolocalizadas (raio 1km a 20km), relatórios com ROI. Múltiplos CTAs "Solicite um orçamento".</p>
+
+<h3>Google Ads para e-commerce</h3>
+<p>Estrutura de serviço por frequência: Tarefas diárias (saldos, suporte), Semanais (otimização Max Performance, Pesquisa, Shopping, Display, Vídeos, relatório), Mensais (relatório personalizado, consultoria 1h, boletos/NFs), Trimestrais (Dashboards Data Studio, plano de mídia).</p>
+
+<h3>Meta Ads para e-commerce</h3>
+<p>Foco em direcionamento assertivo no Instagram/Facebook, planejamento, execução e relatórios detalhados.</p>
+
+<h3>Shopee Ads</h3>
+<p>"Domine o Shopee Ads e Multiplique Suas Vendas" — redução de ACOS, segmentação. Formatos: Anúncios de Busca de Produtos, Busca da Loja, Descoberta, Combinados, Display.</p>
+
+<h3>Amazon Ads</h3>
+<p>Gestão estratégica, redução de ACOS, otimização contínua. Formatos: Sponsored Products, Sponsored Brands, Sponsored Display.</p>
+
+<h3>Consultoria em e-commerce</h3>
+<p>Diagnóstico (ponto A → ponto B), planejamento detalhado com prazos e custos, avaliação gratuita.</p>
+
+<h3>Implantação de e-commerce</h3>
+<p>"Implantamos sua loja virtual em apenas 14 dias" — NuvemShop, Loja Integrada, Shopify, Tray. Briefing, arquitetura, design, escolha de ERP/tema/integrações, cadastro e fotografia de produtos.</p>
+
+<h3>Suporte e Evolução / SEO / Gestão de e-commerce</h3>
+<p>Suporte: manter loja atualizada (NuvemShop, Loja Integrada, Tray, Shopify). SEO: 5 pilares (Planejamento, OnPage, Conteúdo, Link Building, Atendimento/Resultados). Gestão: terceirização do gerente de e-commerce, KPIs, relatórios, funil de conversão.</p>
+
+<h3>Orçamento</h3>
+<p>WhatsApp/Telegram +55 11 94063-5670 + botão "Envie uma mensagem".</p>
+
+<footer>Documento gerado como referência interna para recriação do site. Conteúdo proprietário da Agência Elefef.</footer>
+</div>
+</body>
+</html>

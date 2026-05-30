@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solicite um Orçamento – Agência Elefef</title>
+<meta name="description" content="Entre em contato com a Agência Elefef para solicitar um orçamento de gestão de tráfego pago ou soluções de e-commerce. WhatsApp: +55 11 94063-5670.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="img/Copia-de-Copia-de-elefef.png" type="image/png">
+<style>
+  .orcamento-hero { background: var(--azul); padding: 120px 0 80px; }
+  .orcamento-hero h1 { font-size: clamp(28px,4vw,44px); color: #fff; margin-bottom: 14px; }
+  .orcamento-hero p { font-size:18px; color: rgba(255,255,255,.85); max-width:580px; margin: 0 auto; }
+  .contact-card { background: #fff; border-radius: 16px; padding: 40px; box-shadow: 0 8px 32px rgba(0,0,0,.1); text-align: center; transition: transform .22s, box-shadow .22s; }
+  .contact-card:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(0,0,0,.14); }
+  .contact-card-icon { width: 72px; height: 72px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; }
+  .contact-card h3 { font-size: 20px; font-weight: 600; color: #1a1a1a; margin-bottom: 8px; }
+  .contact-card p { font-size: 15px; color: var(--texto); margin-bottom: 24px; }
+  .wa-card .contact-card-icon { background: #dcfce7; }
+  .wa-card svg { fill: #16a34a; }
+  .phone-card .contact-card-icon { background: #dbeafe; }
+  .phone-card svg { stroke: #1d4ed8; fill:none; }
+  .email-card .contact-card-icon { background: #fef9c3; }
+  .email-card svg { stroke: #854d0e; fill:none; }
+  .services-check { display: flex; flex-direction: column; gap: 12px; text-align: left; }
+  .service-check { display: flex; align-items: center; gap: 12px; padding: 12px 16px; background: var(--cinza-bg); border-radius: 8px; font-size: 14px; color: #333; cursor: pointer; transition: background .2s; }
+  .service-check:hover { background: #e8f0fe; }
+  .service-check input { accent-color: var(--azul); width: 16px; height: 16px; }
+  .form-group { margin-bottom: 20px; }
+  .form-group label { display: block; font-size: 14px; font-weight: 600; color: #333; margin-bottom: 6px; }
+  .form-group input, .form-group textarea, .form-group select { width: 100%; padding: 12px 16px; border: 1.5px solid var(--borda); border-radius: 8px; font-size: 15px; font-family: 'Figtree', sans-serif; color: #333; background: #fff; transition: border-color .2s; outline: none; }
+  .form-group input:focus, .form-group textarea:focus, .form-group select:focus { border-color: var(--azul); }
+  .form-group textarea { min-height: 120px; resize: vertical; }
+  .form-box { background: #fff; border: 1px solid var(--borda); border-radius: 16px; padding: 40px; }
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="container">
+    <div class="header-inner">
+      <a href="index.html" class="logo"><img src="img/Copia-de-Copia-de-elefef.png" alt="Agência Elefef"></a>
+      <nav class="nav" id="main-nav">
+        <div class="nav-item"><a href="quem-somos.html" class="nav-link">Sobre</a></div>
+        <div class="nav-item"><a href="gestao-de-trafego.html" class="nav-link" data-dropdown="t">Gestão de Tráfego <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></a><div class="dropdown"><div class="dropdown-section">Por Segmento</div><a href="trafego-local.html">Tráfego Local para Empresas</a><a href="google-ads-ecommerce.html">Google Ads para E-commerce</a><a href="meta-ads-ecommerce.html">Meta Ads para E-commerce</a><div class="dropdown-section">Marketplace</div><a href="shopee-ads.html">Shopee Ads</a><a href="amazon-ads.html">Amazon Ads</a></div></div>
+        <div class="nav-item"><a href="solucoes.html" class="nav-link" data-dropdown="s">Soluções <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></a><div class="dropdown"><a href="consultoria-ecommerce.html">Consultoria em E-commerce</a><a href="implantacao-ecommerce.html">Implantação de E-commerce</a><a href="suporte-evolucao.html">Suporte e Evolução</a><a href="seo-ecommerce.html">SEO para E-commerce</a><a href="gestao-ecommerce.html">Gestão de E-commerce</a></div></div>
+        <div class="nav-item"><a href="#" class="nav-link">Blog</a></div>
+        <div class="header-cta-mobile" style="display:none;"><a href="orcamento.html" class="btn btn-primary">Orçamento</a></div>
+      </nav>
+      <a href="orcamento.html" class="btn btn-primary header-cta active">Orçamento</a>
+      <button class="menu-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="orcamento-hero text-center">
+  <div class="container">
+    <span class="section-tag light">Contato</span>
+    <h1>Solicite um Orçamento</h1>
+    <p>Nos conte sobre o seu negócio e entraremos em contato rapidamente para apresentar a melhor solução.</p>
+  </div>
+</section>
+
+<!-- CONTATO RÁPIDO -->
+<section class="section bg-cinza">
+  <div class="container">
+    <div class="text-center">
+      <span class="section-tag">Fale Conosco</span>
+      <div class="divider"></div>
+      <h2 class="section-title">Escolha a forma de <span>contato preferida</span></h2>
+    </div>
+    <div class="cards-grid">
+      <div class="contact-card wa-card">
+        <div class="contact-card-icon">
+          <svg width="36" height="36" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </div>
+        <h3>WhatsApp / Telegram</h3>
+        <p>A forma mais rápida de falar com a gente. Respondemos em minutos durante o horário comercial.</p>
+        <p style="font-size:20px;font-weight:700;color:#16a34a;margin-bottom:20px;">+55 11 94063-5670</p>
+        <a href="https://api.whatsapp.com/send?phone=5511940635670&text=Olá%2C%20gostaria%20de%20solicitar%20um%20orçamento" class="btn btn-primary" target="_blank" rel="noopener">Enviar mensagem</a>
+      </div>
+      <div class="contact-card phone-card">
+        <div class="contact-card-icon">
+          <svg width="36" height="36" viewBox="0 0 24 24" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 015.11 12 19.79 19.79 0 012.04 3.37 2 2 0 014 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91A16 16 0 0014 15.83l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+        </div>
+        <h3>Agendar Reunião</h3>
+        <p>Prefere uma conversa mais detalhada? Agende uma reunião online para apresentarmos nossa proposta completa.</p>
+        <p style="font-size:14px;color:#666;margin-bottom:20px;">Reuniões por Zoom, Google Meet ou WhatsApp</p>
+        <a href="https://api.whatsapp.com/send?phone=5511940635670&text=Olá%2C%20gostaria%20de%20agendar%20uma%20reunião%20online" class="btn btn-outline-azul" target="_blank" rel="noopener">Agendar reunião</a>
+      </div>
+      <div class="contact-card email-card">
+        <div class="contact-card-icon">
+          <svg width="36" height="36" viewBox="0 0 24 24" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </div>
+        <h3>E-mail</h3>
+        <p>Envie suas dúvidas ou solicite informações detalhadas por e-mail. Respondemos em até 24 horas úteis.</p>
+        <p style="font-size:16px;font-weight:600;color:#854d0e;margin-bottom:20px;">contato@elefef.com.br</p>
+        <a href="mailto:contato@elefef.com.br?subject=Orçamento Elefef" class="btn btn-outline-azul">Enviar e-mail</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORMULÁRIO -->
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <span class="section-tag">Formulário de Contato</span>
+        <div class="divider left"></div>
+        <h2>Conte-nos sobre seu projeto</h2>
+        <p>Preencha o formulário ao lado com os dados do seu negócio e o serviço desejado. Nossa equipe entrará em contato em até 1 dia útil.</p>
+        <div class="contact-item">
+          <div class="contact-item-icon"><svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><strong>São Paulo – SP</strong><span>Atendimento remoto para todo o Brasil</span></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon"><svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 015.11 12 19.79 19.79 0 012.04 3.37 2 2 0 014 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91A16 16 0 0014 15.83l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+          <div><strong>+55 11 94063-5670</strong><span>WhatsApp e Telegram</span></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon"><svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+          <div><strong>contato@elefef.com.br</strong><span>Resposta em até 24h úteis</span></div>
+        </div>
+
+        <div style="margin-top:28px;">
+          <p style="font-size:14px;font-weight:600;color:#333;margin-bottom:12px;">Serviços disponíveis:</p>
+          <div class="services-check">
+            <label class="service-check"><input type="checkbox"> Google Ads para E-commerce</label>
+            <label class="service-check"><input type="checkbox"> Meta Ads para E-commerce</label>
+            <label class="service-check"><input type="checkbox"> Tráfego Local para Empresas</label>
+            <label class="service-check"><input type="checkbox"> Shopee Ads ou Amazon Ads</label>
+            <label class="service-check"><input type="checkbox"> Implantação de E-commerce</label>
+            <label class="service-check"><input type="checkbox"> SEO para E-commerce</label>
+            <label class="service-check"><input type="checkbox"> Consultoria em E-commerce</label>
+          </div>
+        </div>
+      </div>
+      <div class="form-box">
+        <h3 style="font-size:20px;margin-bottom:24px;">Solicite seu orçamento</h3>
+        <form action="https://api.whatsapp.com/send" method="get" target="_blank" id="orcamento-form">
+          <div class="form-group">
+            <label for="nome">Nome completo *</label>
+            <input type="text" id="nome" placeholder="Seu nome">
+          </div>
+          <div class="form-group">
+            <label for="empresa">Nome da empresa</label>
+            <input type="text" id="empresa" placeholder="Nome da empresa ou site">
+          </div>
+          <div class="form-group">
+            <label for="tel">WhatsApp / Telefone *</label>
+            <input type="tel" id="tel" placeholder="(11) 9 0000-0000">
+          </div>
+          <div class="form-group">
+            <label for="servico">Serviço de interesse</label>
+            <select id="servico">
+              <option value="">Selecione um serviço</option>
+              <option>Google Ads para E-commerce</option>
+              <option>Meta Ads para E-commerce</option>
+              <option>Tráfego Local para Empresas</option>
+              <option>Shopee Ads</option>
+              <option>Amazon Ads</option>
+              <option>Implantação de E-commerce</option>
+              <option>SEO para E-commerce</option>
+              <option>Consultoria em E-commerce</option>
+              <option>Gestão de E-commerce</option>
+              <option>Mais de um serviço</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="mensagem">Conte um pouco sobre seu negócio</label>
+            <textarea id="mensagem" placeholder="Ex: Tenho uma loja de roupas com faturamento mensal de R$ 30k e quero aumentar as vendas..."></textarea>
+          </div>
+          <button type="button" onclick="enviarWhatsApp()" class="btn btn-primary btn-lg" style="width:100%;text-align:center;">
+            Enviar via WhatsApp
+          </button>
+          <p style="font-size:12px;color:#999;margin-top:12px;text-align:center;">Ao enviar, você será redirecionado para o WhatsApp da Elefef.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-top"><div class="container"><h2>Seu cliente ideal está a um clique de distância... <em>Levamos ele até você!</em></h2><p>Não perca mais tempo e dinheiro com campanhas que não entregam resultado.</p><div class="cta-btns"><a href="orcamento.html" class="btn btn-ciano btn-lg">Solicite Orçamento</a><a href="https://api.whatsapp.com/send?phone=5511940635670" class="btn btn-outline btn-lg" target="_blank" rel="noopener">Agendar Reunião</a></div></div></div>
+  <div class="container">
+    <div class="footer-cols">
+      <div class="footer-col"><div class="footer-logo"><img src="img/Copia-de-Copia-de-elefef.png" alt="Elefef"></div><p class="footer-desc">Agência especializada em gestão de tráfego pago e soluções para e-commerce.</p></div>
+      <div class="footer-col"><h4>Nossa Agência</h4><ul><li><a href="quem-somos.html">Sobre Nós</a></li><li><a href="orcamento.html">Solicite Orçamento</a></li><li><a href="https://api.whatsapp.com/send?phone=5511940635670" target="_blank">Agende uma Reunião</a></li></ul></div>
+      <div class="footer-col"><h4>Gestão de Tráfego</h4><ul><li><a href="google-ads-ecommerce.html">Google Ads</a></li><li><a href="meta-ads-ecommerce.html">Meta Ads</a></li><li><a href="trafego-local.html">Negócio Local</a></li><li><a href="shopee-ads.html">Shopee Ads</a></li><li><a href="amazon-ads.html">Amazon Ads</a></li></ul></div>
+      <div class="footer-col"><h4>Soluções E-commerce</h4><ul><li><a href="implantacao-ecommerce.html">Implantação</a></li><li><a href="consultoria-ecommerce.html">Consultoria</a></li><li><a href="seo-ecommerce.html">SEO</a></li><li><a href="gestao-ecommerce.html">Gestão</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 Agência Elefef. Todos os Direitos Reservados.</p><p>WhatsApp: <a href="https://api.whatsapp.com/send?phone=5511940635670" style="color:rgba(255,255,255,.5)">+55 11 94063-5670</a></p></div>
+  </div>
+</footer>
+<a href="https://api.whatsapp.com/send?phone=5511940635670" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+
+<script>
+function enviarWhatsApp() {
+  const nome = document.getElementById('nome').value || 'Visitante';
+  const empresa = document.getElementById('empresa').value;
+  const tel = document.getElementById('tel').value;
+  const servico = document.getElementById('servico').value;
+  const msg = document.getElementById('mensagem').value;
+  let texto = `Olá! Sou *${nome}*`;
+  if (empresa) texto += ` da empresa *${empresa}*`;
+  texto += '.\n\nVim pelo site e gostaria de solicitar um orçamento.';
+  if (servico) texto += `\n\n*Serviço:* ${servico}`;
+  if (tel) texto += `\n*Contato:* ${tel}`;
+  if (msg) texto += `\n\n*Sobre o meu negócio:*\n${msg}`;
+  window.open(`https://api.whatsapp.com/send?phone=5511940635670&text=${encodeURIComponent(texto)}`, '_blank');
+}
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>
